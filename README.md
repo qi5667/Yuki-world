@@ -1,5 +1,9 @@
 # Yuki world
 
+[在线体验 Yuki world →](https://yuki-world-wangyuqi77.top/)
+
+正式网站由 EdgeOne 托管；本仓库提供脱敏演示源码。
+
 ![Yuki world 森屿首页](yuki-world-preview.jpg)
 
 一个可以散步、探索经历、种下植物的 3D 森屿。使用 Vite + Three.js，包含可行走人物、北京时间日月时钟、内容卡片和互动花园。
